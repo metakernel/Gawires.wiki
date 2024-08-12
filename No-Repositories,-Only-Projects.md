@@ -1,0 +1,3 @@
+Since all objects are stored in the Asset Gist, Gawires dont have repositories as the other VCS does. Instead in Gawires, projects are the equivalent of remote repository...
+
+TODO: Continu documentation.
